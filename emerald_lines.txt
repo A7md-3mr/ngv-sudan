@@ -1,0 +1,126 @@
+870:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+911:                            className="flex items-center justify-between p-5 bg-emerald-600 text-white rounded-2xl shadow-sm hover:bg-emerald-700 transition-colors"
+929:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+943:                              className="flex items-center justify-between p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:bg-emerald-50 transition-colors"
+957:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+963:                        <div className="p-6 bg-white rounded-3xl border border-emerald-100 shadow-xl space-y-4">
+964:                          <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+965:                            <span className="text-xs font-bold text-emerald-800 block mb-1">{t.offices.bankAccount}</span>
+967:                              <span className="font-mono font-bold text-emerald-600 text-lg">{selectedNgvBank.account_number}</span>
+973:                                className="bg-white p-2 rounded-xl shadow-sm border border-emerald-100"
+975:                                <FileText size={16} className="text-emerald-600" />
+979:                          <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+980:                            <span className="text-xs font-bold text-emerald-800 block mb-1">{t.offices.accountHolder}</span>
+981:                            <span className="font-bold text-emerald-900">{selectedNgvBank.account_holder}</span>
+991:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+1010:                              className="flex items-center justify-between p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:bg-emerald-50 transition-colors"
+1024:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+1044:                              className="p-5 bg-white rounded-2xl border border-emerald-50 shadow-sm hover:bg-emerald-50 transition-colors text-start"
+1046:                              <p className="font-bold text-emerald-700">{org.name}</p>
+1047:                              <p className="text-xs text-emerald-600 mt-1">{org.sector}</p>
+1066:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+1071:                        <div className="bg-white p-6 rounded-3xl shadow-xl border border-emerald-100 space-y-6">
+1073:                             <h4 className="text-2xl font-bold text-emerald-800">{selectedOrg.name}</h4>
+1074:                             <span className="inline-block px-3 py-1 bg-emerald-50 text-emerald-600 rounded-full text-xs font-bold mt-2">
+1080:                             <h5 className="font-bold text-emerald-700 text-sm mb-2">{isRtl ? 'عن المنظمة' : 'About'}</h5>
+1085:                             <h5 className="font-bold text-emerald-700 text-sm mb-2">{isRtl ? 'الولايات التي تعمل بها (اختر ولاية لدعمها)' : 'States of operation (Select to support)'}</h5>
+1100:                                   className="px-3 py-2 bg-emerald-50 text-emerald-700 rounded-xl text-xs font-bold border border-emerald-100 hover:bg-emerald-600 hover:text-white transition-colors"
+1109:                             <h5 className="font-bold text-emerald-700 text-sm mb-2">{isRtl ? 'الحسابات البنكية' : 'Bank Accounts'}</h5>
+1110:                             <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+1111:                               <span className="text-[10px] font-bold text-emerald-800 block mb-1">{t.offices.bankAccount}</span>
+1113:                                 <span className="font-mono font-bold text-emerald-600 text-lg">{selectedOrg.bank_account}</span>
+1119:                                   className="bg-white p-2 rounded-xl shadow-sm border border-emerald-100"
+1121:                                   <FileText size={16} className="text-emerald-600" />
+1125:                             <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+1126:                               <span className="text-[10px] font-bold text-emerald-800 block mb-1">{t.offices.accountHolder}</span>
+1127:                               <span className="font-bold text-emerald-900">{selectedOrg.bank_user}</span>
+1133:                               <h5 className="font-bold text-emerald-700 text-sm mb-3">{isRtl ? 'مواقع التواصل الاجتماعي' : 'Social Media'}</h5>
+1141:                                     className="p-3 bg-emerald-600 text-white rounded-2xl shadow-md hover:bg-emerald-700 transition-colors"
+1157:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+1175:                              className="flex items-center justify-between p-4 bg-white rounded-2xl border border-emerald-50 shadow-sm"
+1186:                      <div className="bg-white p-6 rounded-3xl shadow-xl border border-emerald-100 space-y-4">
+1189:                          className="text-emerald-600 text-sm font-bold flex items-center gap-1"
+1203:                          className="w-full p-4 bg-emerald-50 rounded-2xl outline-none min-h-[120px]"
+1236:                          className={`w-full p-4 text-white rounded-2xl font-bold shadow-lg transition-all ${isSubmitting ? 'bg-emerald-400 cursor-not-allowed' : 'bg-emerald-600 hover:bg-emerald-700'}`}
+1248:                        className="flex items-center gap-4 p-5 bg-emerald-600 text-white rounded-3xl shadow-lg hover:bg-emerald-700 transition-colors"
+1268:                className="flex items-center gap-2 px-4 py-2 bg-emerald-600 text-white rounded-full font-bold shadow-md"
+1279:                className="bg-white p-6 rounded-3xl shadow-xl border border-emerald-100 space-y-4"
+1286:                  className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1292:                  className="w-full p-3 bg-emerald-50 rounded-xl outline-none min-h-[100px]"
+1298:                    className="p-3 bg-emerald-50 rounded-xl outline-none text-sm"
+1310:                    className="p-3 bg-emerald-50 rounded-xl outline-none text-sm"
+1323:                    className={`flex-1 p-2 rounded-xl flex items-center justify-center gap-2 ${newsType === 'article' ? 'bg-emerald-600 text-white' : 'bg-emerald-50 text-emerald-600'}`}
+1329:                    className={`flex-1 p-2 rounded-xl flex items-center justify-center gap-2 ${newsType === 'image' ? 'bg-emerald-600 text-white' : 'bg-emerald-50 text-emerald-600'}`}
+1335:                    className={`flex-1 p-2 rounded-xl flex items-center justify-center gap-2 ${newsType === 'video' ? 'bg-emerald-600 text-white' : 'bg-emerald-50 text-emerald-600'}`}
+1342:                  className="w-full p-3 bg-emerald-600 text-white rounded-xl font-bold"
+1351:                <div key={post.id} className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1353:                    <div className="w-8 h-8 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-xs font-bold">
+1363:                            <span className="text-emerald-600 font-medium">
+1375:                  <div className="mt-4 flex items-center gap-2 text-emerald-600 text-xs font-medium">
+1429:            <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1430:              <h3 className="text-xl font-bold text-emerald-800 mb-2">{selectedTask.title}</h3>
+1435:              <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1436:                <h4 className="font-bold text-emerald-700 mb-3 flex items-center gap-2">
+1441:                    <a key={i} href={`tel:${p}`} className="block text-emerald-600 font-medium">{p}</a>
+1448:              <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1449:                <h4 className="font-bold text-emerald-700 mb-3 flex items-center gap-2">
+1454:                    <a key={i} href={l} target="_blank" rel="noopener noreferrer" className="block text-emerald-600 font-medium break-all">{l}</a>
+1461:              <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1462:                <h4 className="font-bold text-emerald-700 mb-3 flex items-center gap-2">
+1502:                    className="flex-1 flex items-center justify-center gap-3 p-5 bg-emerald-600 text-white rounded-2xl shadow-lg font-bold"
+1509:                    className="p-5 bg-emerald-50 text-emerald-600 rounded-2xl border border-emerald-200 font-bold text-sm"
+1540:                className="p-2 bg-emerald-600 text-white rounded-xl font-bold text-sm flex items-center gap-1"
+1561:                className="p-2 bg-emerald-100 text-emerald-700 rounded-xl font-bold text-sm"
+1571:            <div className="bg-white p-6 rounded-3xl shadow-lg border-2 border-emerald-100 space-y-4">
+1578:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1584:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1595:                  }} className="w-full p-2 bg-emerald-50 rounded-lg text-sm" />
+1597:                <button onClick={() => setNewTaskPhones([...newTaskPhones, ''])} className="text-xs text-emerald-600 font-bold">+ {isRtl ? 'إضافة رقم' : 'Add Phone'}</button>
+1607:                  }} className="w-full p-2 bg-emerald-50 rounded-lg text-sm" />
+1609:                <button onClick={() => setNewTaskLinks([...newTaskLinks, ''])} className="text-xs text-emerald-600 font-bold">+ {isRtl ? 'إضافة رابط' : 'Add Link'}</button>
+1619:                  }} className="w-full p-2 bg-emerald-50 rounded-lg text-sm" />
+1621:                <button onClick={() => setNewTaskFiles([...newTaskFiles, ''])} className="text-xs text-emerald-600 font-bold">+ {isRtl ? 'إضافة ملف' : 'Add File'}</button>
+1625:                <button onClick={handleAddTask} disabled={isSubmitting} className="flex-1 p-3 bg-emerald-600 text-white rounded-xl font-bold">
+1635:          <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1636:            <h3 className="text-lg font-bold text-emerald-700 mb-3">{t.departments.tasks}</h3>
+1641:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none text-sm"
+1649:          <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1650:            <h3 className="text-lg font-bold text-emerald-700 mb-3">{isRtl ? 'قائمة المهام' : 'Tasks List'}</h3>
+1658:                      className={`flex-1 flex items-center justify-between p-4 rounded-2xl border transition-colors text-right ${task.assigned_user_id ? 'bg-yellow-50 border-yellow-200' : 'bg-emerald-50 border-emerald-100 hover:bg-emerald-100'}`}
+1661:                        <span className={`font-bold ${task.assigned_user_id ? 'text-yellow-800' : 'text-emerald-800'}`}>{task.title}</span>
+1668:                      <ChevronLeft size={18} className={task.assigned_user_id ? 'text-yellow-400' : 'text-emerald-400'} />
+1697:          <section className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1698:            <h3 className="text-lg font-bold text-emerald-700 mb-3">{t.departments.values}</h3>
+1703:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none text-sm"
+1714:              className="w-full p-4 bg-emerald-600 text-white rounded-2xl font-bold shadow-lg"
+1724:            className="flex items-center justify-center gap-3 p-5 bg-emerald-600 text-white rounded-2xl shadow-lg font-bold"
+1733:              className="w-full p-4 border-2 border-dashed border-emerald-200 rounded-2xl text-emerald-400 font-medium mt-12"
+1745:      <div className="w-full max-w-sm bg-white p-8 rounded-3xl shadow-xl border border-emerald-50">
+1747:          <ShieldCheck size={48} className="text-emerald-600" />
+1755:          className="w-full p-4 bg-emerald-50 rounded-xl mb-4 outline-none focus:ring-2 focus:ring-emerald-500 text-center"
+1759:          className="w-full p-4 bg-emerald-600 text-white rounded-xl font-bold hover:bg-emerald-700 transition-colors"
+1765:          className="w-full mt-4 text-emerald-600 font-medium"
+1819:              <div className="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50 flex justify-between items-center">
+1823:                  <p className="text-xs font-mono text-emerald-600">{u.member_id}</p>
+1907:        <div className="space-y-6 bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+1914:              className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1923:              className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1930:              className={`w-12 h-6 rounded-full transition-colors relative ${settings.auto_approve === 'true' ? 'bg-emerald-600' : 'bg-gray-300'}`}
+1941:              className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1944:          <hr className="border-emerald-50" />
+1951:              className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1960:              className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+1972:            className="w-full p-4 bg-emerald-600 text-white rounded-xl font-bold flex items-center justify-center gap-2"
+1983:            <div key={p.id} className="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50">
+1994:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none text-sm mb-2"
+2007:                className="w-full p-3 bg-emerald-50 rounded-xl outline-none text-sm"
+2018:            <div key={bank.id} className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+2019:              <h4 className="font-bold text-emerald-700 mb-4">{isRtl ? bank.bank_name_ar : bank.bank_name_en}</h4>
+2028:                      className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+2037:                      className="w-full p-3 bg-emerald-50 rounded-xl outline-none"
+2043:                      className="flex-1 p-3 bg-emerald-600 text-white rounded-xl font-bold"
+2059:                    <p className="font-mono font-bold text-emerald-600">{bank.account_number}</p>
+2069:                    className="p-2 text-emerald-600 hover:bg-emerald-50 rounded-lg"
+2083:            <div key={org.id} className="bg-white p-6 rounded-3xl shadow-sm border border-emerald-50">
+2086:                  <h4 className="font-bold text-emerald-800">{org.name}</h4>
+2087:                  <p className="text-xs text-emerald-600">{org.sector}</p>
